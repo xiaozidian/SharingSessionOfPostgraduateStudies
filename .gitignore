@@ -1,0 +1,8 @@
+# Claude Code 本地配置
+.claude/
+
+# macOS
+.DS_Store
+
+# 图片处理中间产物
+*.b64
